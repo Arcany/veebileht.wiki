@@ -1,0 +1,1 @@
+Hetkel ei ole projektiga raskusi ette tulnud, sest projekt on veel algstaadiumis ja mõlemad meeskonnaliikmed on varem HTML'i, CSS'i ja JavaScriptiga kokku puutunud.
